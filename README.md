@@ -54,7 +54,7 @@ The splash screen shows **BUILD N**, so you can match a device to its release. `
 | [T-Display SF32 + keypad board](docs/boards/lilygo-t-display-sf32.md) | 480×480 AMOLED touchscreen, keypad | ✅ | `TDisplaySF32`: `-install.zip`, `-update.bin` |
 | [T-Display K230](docs/boards/lilygo-t-display-k230.md) | AMOLED touchscreen, keyboard base, Linux | ✅ beta | `TDisplayK230`: in its [beta 2 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-k230-140-2) (from Cairn 140) |
 | [T5 E-Paper S3 Pro](docs/experimental.md) | 4.7" touch e-paper | experimental | `T5EpaperPro`: in its [experimental release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-t5epd-127) |
-| [T-Echo, T-Echo Lite](docs/experimental.md) | e-paper, buttons | experimental | `TEcho`, `TEchoLite`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140) |
+| [T-Echo, T-Echo Lite](docs/experimental.md) | e-paper, buttons | experimental | `TEcho`, `TEchoLite`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140-2) |
 | [T-Beam, T-Beam Supreme, T-Beam 1W, T3S3, T-LoRa V2.1-1.6, T-Impulse Plus](docs/boards/preview-boards.md) | OLED (optional on some), one button | 🧪 | in [Cairn 107 preview](https://github.com/cvhviz/CAIRN/releases/tag/cairn-v107-preview) |
 
 #### Seeed
@@ -78,7 +78,7 @@ The L1 Pro has three companion builds, one per screen (the stock SH1106 OLED, th
 | [V4-R8 (OLED)](docs/boards/heltec-one-button.md) | 0.96" OLED, one button, Wi-Fi | ✅ beta | `HeltecV4R8`: `-ble-full.bin`, `-ble-update.bin` (from Cairn 131) |
 | [V4 (OLED), the plain V4](docs/experimental.md) | 0.96" OLED, one button, Wi-Fi | 🧪 experimental | `HeltecV4`: `-ble-full.bin` in [experimental-heltec-v4-137](https://github.com/cvhviz/CAIRN/releases/tag/experimental-heltec-v4-137) |
 | [Vision Master T190](docs/experimental.md) | 1.9" color TFT, wheel | experimental | `HeltecT190`: `-ble-full.bin`, `-usb-full.bin` in [experimental-t190-130](https://github.com/cvhviz/CAIRN/releases/tag/experimental-t190-130) |
-| [MeshPocket](docs/experimental.md) | e-paper, one button | experimental | `HeltecMeshPocket`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140) |
+| [MeshPocket](docs/experimental.md) | e-paper, one button | experimental | `HeltecMeshPocket`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140-2) |
 | [Mesh Node T096](docs/boards/heltec-t096.md) | 0.96" color TFT, one button | ✅ | `HeltecT096`: `-ble.uf2`, `-usb.uf2` |
 | [Mesh Node T114](docs/boards/heltec-t096.md#from-cairn-133) | 1.14" color TFT, one button | ✅ beta | `HeltecT114`: `-ble.uf2` (from Cairn 133) |
 | [Mesh Node T096 repeater](docs/boards/compact-repeater.md) | 0.96" color TFT, one button | ✅ | `HeltecT096`: `-repeater.uf2` |
@@ -92,8 +92,8 @@ Check which Heltec V4 you have before installing: the touch build for the Expans
 | Board | Screen and input | Status | Files (`MeshCore-<Board>-…`) |
 | --- | --- | --- | --- |
 | [ThinkNode M9](docs/boards/thinknode-m9.md) | 2.4" screen, keyboard, d-pad | ✅ | `ThinkNodeM9`: `-full.bin`, `-update.bin`; the USB companion `ThinkNodeM9USB`: `-full.bin`, `-update.bin` |
-| [ThinkNode M1, M8](docs/experimental.md) | e-paper, buttons | experimental | `ThinkNodeM1`, `ThinkNodeM8`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140) |
-| [ThinkNode M5](docs/experimental.md) | e-paper, two buttons | experimental | `ThinkNodeM5`: `-ble-full.bin`, `-ble-update.bin` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140) |
+| [ThinkNode M1, M8](docs/experimental.md) | e-paper, buttons | experimental | `ThinkNodeM1`, `ThinkNodeM8`: `-ble.uf2` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140-2) |
+| [ThinkNode M5](docs/experimental.md) | e-paper, two buttons | experimental | `ThinkNodeM5`: `-ble-full.bin`, `-ble-update.bin` in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140-2) |
 | [ThinkNode M2](docs/boards/preview-boards.md) | OLED, one button | 🧪 | in [Cairn 107 preview](https://github.com/cvhviz/CAIRN/releases/tag/cairn-v107-preview) |
 
 #### Other boards (🧪 preview)
