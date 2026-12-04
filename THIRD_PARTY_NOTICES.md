@@ -130,9 +130,9 @@ This build also includes:
 |---|---|---|---|
 | [FastEPD](https://github.com/bitbank2/FastEPD) 2.2.0, © BitBank Software, Inc. | The e-paper panel driver, with Cairn's patches | Apache 2.0 | [FastEPD-LICENSE.txt](licenses/FastEPD-LICENSE.txt) |
 
-## The LilyGO T-Display K230 build (experimental)
+## The LilyGO T-Display K230 and T-Display CM0 builds (experimental)
 
-This build also includes:
+These builds also include:
 
 | Work | Used for | License | Text |
 |---|---|---|---|
@@ -165,7 +165,7 @@ The compiler runtime libraries are statically linked into every image: GCC's lib
 
 ## LGPL relinking materials
 
-The LGPL lets you modify the LGPL libraries above and use your modified versions with Cairn. For each Cairn release, the materials to do this are available on request for every image that contains an LGPL component (every ESP32 and nRF52 image). The T-Display SF32 and K230 images contain no LGPL code. For each image the materials are:
+The LGPL lets you modify the LGPL libraries above and use your modified versions with Cairn. For each Cairn release, the materials to do this are available on request for every image that contains an LGPL component (every ESP32 and nRF52 image). The T-Display SF32, K230 and CM0 images contain no LGPL code. For each image the materials are:
 
 - Cairn's compiled object files and archives for that image, with the exact linker command, linker scripts and build flags, so the image can be relinked against a modified copy of the LGPL libraries.
 - The exact version of each LGPL library's source used in that image, or a pointer to it:

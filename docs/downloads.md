@@ -33,6 +33,7 @@ Status: ✅ tested on hardware · ✅ beta: tested, new to Cairn · 🧪 preview
 | | | `MeshCore-TDisplaySF32-CairnN-<date>-update.bin` (and `.sha256`) | the Wi-Fi update; the board fetches it itself |
 
 - **T-Display K230 Kit:** a beta release of its own from Cairn 140 (`MeshCore-TDisplayK230-…-cairn-bin` and its boot files); see [its page](boards/lilygo-t-display-k230.md).
+- **T-Display CM0:** an experimental release of its own from Cairn 140 (`MeshCore-TDisplayCM0-…`: a `.tar.gz` with the program and its installer); see [its page](boards/lilygo-t-display-cm0.md).
 - **T5 E-Paper S3 Pro:** experimental test builds only, as `MeshCore-T5EpaperPro-…-full.bin`; see [Experimental builds](experimental.md).
 - **T-Echo, T-Echo Lite:** experimental, in the [e-ink boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-eink-140-2) (`MeshCore-TEcho-…-ble.uf2`, `MeshCore-TEchoLite-…-ble.uf2`); see [Experimental builds](experimental.md).
 
