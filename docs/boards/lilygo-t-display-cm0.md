@@ -8,21 +8,22 @@ The T-Display CM0 has the same 4.1" AMOLED (568×1232, touch), LR2021 radio and 
 |---|---|
 | Screen and touch | the K230's layouts, portrait or landscape; the panel's own brightness control; a tap, a key or the power key wakes it |
 | Power key | the user button: a press wakes or darkens the screen; a 3 s hold still powers off (LilyGO's service) |
-| Radio | LR2021 LoRa: send and receive, the Spectrum page; Spectrum's Live view and Listen on the chip's ROM 1.24 |
+| Radio | LR2021 LoRa: send and receive, the Spectrum page; Spectrum's Live view and Listen on the chip's ROM 1.24; the interrupt line found at startup |
+| GPS | the nRF9151 on its USB port, on and off with the Quick panel's GPS tile |
 | Keyboard base | typing, F1–F6 for the side tabs, the LilyGO key for Home (twice: the Apps), the Mic key for the Recorder; the three LEDs: Caps Lock, unread messages, LoRa activity |
 | Battery | when LilyGO's battery drivers see one: percent, charging, a Battery page |
 | Wi-Fi | scanning and joining through NetworkManager; a connection Cairn didn't make (an SSH session) is left alone; online maps |
 | Sound | alerts and the music player through the board's ES8389; the Recorder on its mic |
 
-**Not in this build:** the camera, Bluetooth, GNSS, the key light, online updates.
+**Not in this build:** the camera, Bluetooth, the key light, online updates.
 
 ## Which file
 
-Download from the [CM0 experimental 2 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-cm0-140-2): it isn't in the main release and no online update offers it.
+Download from the [CM0 experimental 3 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-cm0-140-3): it isn't in the main release and no online update offers it.
 
 | File | Use |
 |---|---|
 | `MeshCore-TDisplayCM0-Cairn140-<date>.tar.gz` | the program, its installer and its service: unpack it on the board and run `sudo sh install.sh cairn-bin` |
 | `MeshCore-TDisplayCM0-Cairn140-<date>-cairn-bin` | the program on its own, to update: `/root/cairn-bin` |
 
-The installer stops LilyGO's desktop and starts Cairn in its place at every boot; `sudo sh install.sh --uninstall` gives the screen back to LilyGO's desktop. The release notes have the steps and what to send back.
+The installer stops LilyGO's launcher and `meshtasticd` (which holds the same radio) and starts Cairn in their place at every boot; `sudo sh install.sh --uninstall` starts them again. The release notes have the steps and what to send back.
