@@ -17,111 +17,101 @@ Some boards have only a Bluetooth or only a USB image. Preview boards don't upda
 
 ## Boards and files
 
-Files in the current preview release, [Cairn 107 preview](https://github.com/cvhviz/CAIRN/releases/tag/cairn-v107-preview):
+Files in the [experimental boards release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-boards-141), built from Cairn 141 (before it, the only build for most of these was the [Cairn 107 preview](https://github.com/cvhviz/CAIRN/releases/tag/cairn-v107-preview)). The same release has the Heltec V3, plain V4 and V4 Expansion Kit, and T190 companions, the T5 E-Paper S3 Pro, the MeshPager X2, and USB builds of the V4-R8 OLED, Wireless Tracker V2 and T-Deck: see [Experimental builds](../experimental.md). The Wireless Tracker V2 and V4-R8 (OLED) companions are in the normal release from Cairn 131 ([their page](heltec-one-button.md)).
 
 | Board | File | Use |
 |---|---|---|
 | **nRF52840 (`.uf2`: double-tap Reset, copy)** | | |
-| 🧪 B&Q Nano G2 Ultra | `MeshCore-NanoG2Ultra-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-NanoG2Ultra-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 GAT562 30S Mesh Kit (from Cairn 131 on the L1 Pro's interface, in its [experimental release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-gat562-131)) | `MeshCore-GAT562MeshKit-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-GAT562MeshKit-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 GAT562 Mesh Tracker Pro | `MeshCore-GAT562TrackerPro-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-GAT562TrackerPro-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 GAT562 Mesh Watch13 | `MeshCore-GAT562Watch13-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-| 🧪 Heltec T1 (color TFT) | `MeshCore-HeltecT1-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-HeltecT1-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 Keepteen LT1 | `MeshCore-KeepteenLT1-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-KeepteenLT1-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 LilyGO T-Impulse Plus | `MeshCore-TImpulsePlus-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-| 🧪 Meshtiny | `MeshCore-Meshtiny-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-Meshtiny-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 ProMicro | `MeshCore-ProMicro-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-ProMicro-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 RAK3401 | `MeshCore-RAK3401-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-RAK3401-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
-| 🧪 RAK4631 | `MeshCore-RAK4631-Cairn107-2026-10-05-ble.uf2` | companion over Bluetooth |
-|  | `MeshCore-RAK4631-Cairn107-2026-10-05-usb.uf2` | companion over USB serial |
+| 🧪 B&Q Nano G2 Ultra | `MeshCore-NanoG2Ultra-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-NanoG2Ultra-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 GAT562 30S Mesh Kit (on the L1 Pro's interface, with the whole joystick, from Cairn 131) | `MeshCore-GAT562MeshKit-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-GAT562MeshKit-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 GAT562 Mesh Tracker Pro | `MeshCore-GAT562TrackerPro-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-GAT562TrackerPro-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 GAT562 Mesh Watch13 | `MeshCore-GAT562Watch13-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+| 🧪 Heltec T1 (color TFT) | `MeshCore-HeltecT1-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-HeltecT1-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 Keepteen LT1 | `MeshCore-KeepteenLT1-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-KeepteenLT1-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 LilyGO T-Impulse Plus | `MeshCore-TImpulsePlus-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+| 🧪 Meshtiny | `MeshCore-Meshtiny-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-Meshtiny-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 ProMicro | `MeshCore-ProMicro-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-ProMicro-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 RAK3401 | `MeshCore-RAK3401-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-RAK3401-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
+| 🧪 RAK4631 | `MeshCore-RAK4631-Cairn141-2026-12-08-ble.uf2` | companion over Bluetooth |
+|  | `MeshCore-RAK4631-Cairn141-2026-12-08-usb.uf2` | companion over USB serial |
 | **ESP32-S3 (`-full.bin` / `-update.bin`)** | | |
-| 🧪 Ebyte EoRa-S3 | `MeshCore-EoRaS3-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-EoRaS3-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-EoRaS3-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-EoRaS3-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Elecrow ThinkNode M2 | `MeshCore-ThinkNodeM2-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-ThinkNodeM2-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-ThinkNodeM2-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-ThinkNodeM2-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Heltec V3 (OLED) | `MeshCore-HeltecV3-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV3-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecV3-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV3-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Heltec V4, standard 2 MB PSRAM (OLED) | `MeshCore-HeltecV4-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV4-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecV4-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV4-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Heltec V4-R8, 8 MB PSRAM (OLED, no Expansion Kit): ✅ in the normal release from Cairn 131, see [its page](heltec-one-button.md) | `MeshCore-HeltecV4R8-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV4R8-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecV4R8-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV4R8-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Heltec Wireless Tracker V1 (color TFT) | `MeshCore-HeltecTracker-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecTracker-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecTracker-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecTracker-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Heltec Wireless Tracker V2 (color TFT): ✅ in the normal release from Cairn 131, see [its page](heltec-one-button.md) | `MeshCore-HeltecTrackerV2-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecTrackerV2-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecTrackerV2-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecTrackerV2-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 LilyGO T-Beam 1W | `MeshCore-TBeam1W-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TBeam1W-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-TBeam1W-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TBeam1W-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 LilyGO T-Beam Supreme (SX1262) | `MeshCore-TBeamSupreme-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TBeamSupreme-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-| 🧪 LilyGO T3S3 (SX1262) | `MeshCore-T3S3SX1262-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-T3S3SX1262-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-T3S3SX1262-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-T3S3SX1262-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 LilyGO T3S3 (SX1276) | `MeshCore-T3S3SX1276-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-T3S3SX1276-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-T3S3SX1276-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-T3S3SX1276-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Meshnology W12 | `MeshCore-MeshnologyW12-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshnologyW12-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-MeshnologyW12-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshnologyW12-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Seeed XIAO ESP32-S3 | `MeshCore-XiaoS3-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-XiaoS3-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-XiaoS3-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-XiaoS3-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Seeed XIAO ESP32-S3 + Wio-SX1262 kit | `MeshCore-XiaoS3Wio-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-XiaoS3Wio-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-XiaoS3Wio-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-XiaoS3Wio-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Station G2 (USB build only) | `MeshCore-StationG2-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-StationG2-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 Station G3 (USB build only) | `MeshCore-StationG3-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-StationG3-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Ebyte EoRa-S3 | `MeshCore-EoRaS3-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-EoRaS3-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-EoRaS3-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-EoRaS3-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Elecrow ThinkNode M2 | `MeshCore-ThinkNodeM2-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-ThinkNodeM2-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-ThinkNodeM2-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-ThinkNodeM2-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Heltec Wireless Tracker V1 (color TFT) | `MeshCore-HeltecTracker-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-HeltecTracker-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-HeltecTracker-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-HeltecTracker-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 LilyGO T-Beam 1W | `MeshCore-TBeam1W-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TBeam1W-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-TBeam1W-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TBeam1W-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 LilyGO T-Beam Supreme (SX1262) | `MeshCore-TBeamSupreme-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TBeamSupreme-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+| 🧪 LilyGO T3S3 (SX1262) | `MeshCore-T3S3SX1262-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-T3S3SX1262-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-T3S3SX1262-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-T3S3SX1262-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 LilyGO T3S3 (SX1276) | `MeshCore-T3S3SX1276-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-T3S3SX1276-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-T3S3SX1276-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-T3S3SX1276-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Meshnology W12 | `MeshCore-MeshnologyW12-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshnologyW12-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-MeshnologyW12-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshnologyW12-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Seeed XIAO ESP32-S3 | `MeshCore-XiaoS3-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-XiaoS3-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-XiaoS3-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-XiaoS3-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Seeed XIAO ESP32-S3 + Wio-SX1262 kit | `MeshCore-XiaoS3Wio-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-XiaoS3Wio-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-XiaoS3Wio-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-XiaoS3Wio-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Station G2 | `MeshCore-StationG2-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-StationG2-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-StationG2-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-StationG2-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Station G3 (BQESP32V1M MCU board) | `MeshCore-StationG3-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-StationG3-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-StationG3-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-StationG3-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+|  | `MeshCore-StationG3-Cairn141-2026-12-08-repeater-full.bin` | repeater; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-StationG3-Cairn141-2026-12-08-repeater-update.bin` | repeater; update: `0x10000` |
 | **Original ESP32 (`-full.bin` / `-update.bin`)** | | |
-| 🧪 Heltec V2 (OLED) | `MeshCore-HeltecV2-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV2-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-HeltecV2-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-HeltecV2-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 LilyGO T-Beam (SX1262) | `MeshCore-TBeamSX1262-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TBeamSX1262-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-| 🧪 LilyGO T-Beam (SX1276) | `MeshCore-TBeamSX1276-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TBeamSX1276-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-| 🧪 LilyGO T-LoRa V2.1-1.6 | `MeshCore-TLoraV2116-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TLoraV2116-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-TLoraV2116-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-TLoraV2116-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 MeshAdventurer (SX1262) | `MeshCore-MeshAdventurerSX1262-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshAdventurerSX1262-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-MeshAdventurerSX1262-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshAdventurerSX1262-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
-| 🧪 MeshAdventurer (SX1268) | `MeshCore-MeshAdventurerSX1268-Cairn107-2026-10-05-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshAdventurerSX1268-Cairn107-2026-10-05-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
-|  | `MeshCore-MeshAdventurerSX1268-Cairn107-2026-10-05-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
-|  | `MeshCore-MeshAdventurerSX1268-Cairn107-2026-10-05-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 Heltec V2 (OLED) | `MeshCore-HeltecV2-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-HeltecV2-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-HeltecV2-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-HeltecV2-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 LilyGO T-Beam (SX1262) | `MeshCore-TBeamSX1262-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TBeamSX1262-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+| 🧪 LilyGO T-Beam (SX1276) | `MeshCore-TBeamSX1276-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TBeamSX1276-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+| 🧪 LilyGO T-LoRa V2.1-1.6 | `MeshCore-TLoraV2116-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TLoraV2116-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-TLoraV2116-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-TLoraV2116-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 MeshAdventurer (SX1262) | `MeshCore-MeshAdventurerSX1262-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshAdventurerSX1262-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-MeshAdventurerSX1262-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshAdventurerSX1262-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
+| 🧪 MeshAdventurer (SX1268) | `MeshCore-MeshAdventurerSX1268-Cairn141-2026-12-08-ble-full.bin` | companion over Bluetooth; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshAdventurerSX1268-Cairn141-2026-12-08-ble-update.bin` | companion over Bluetooth; update: `0x10000` |
+|  | `MeshCore-MeshAdventurerSX1268-Cairn141-2026-12-08-usb-full.bin` | companion over USB serial; first install or recovery: `0x0` after a full erase |
+|  | `MeshCore-MeshAdventurerSX1268-Cairn141-2026-12-08-usb-update.bin` | companion over USB serial; update: `0x10000` |
 
 🧪 = preview, not yet tried on hardware.
 
@@ -131,7 +121,7 @@ nRF52840: rak4631, rak3401, promicro, nano_g2_ultra, heltec_t1, gat562_mesh_trac
   gat562_mesh_watch13 (ble only), meshtiny, keepteen_lt1, lilygo_t_impulse_plus (ble only)
 ESP32-S3: heltec_v4 (OLED), heltec_v4_r8 (OLED), heltec_v3, heltec_tracker, heltec_tracker_v2,
   lilygo_tbeam_supreme_SX1262 (ble only), lilygo_tbeam_1w, lilygo_t3s3 (sx1262), lilygo_t3s3_sx1276,
-  station_g2 (usb only), station_g3_esp32 (usb only), xiao_s3, xiao_s3_wio, thinknode_m2, meshnology_w12, ebyte_eora_s3
+  station_g2, station_g3_esp32 (and its repeater), xiao_s3, xiao_s3_wio, thinknode_m2, meshnology_w12, ebyte_eora_s3
 ESP32 (original): heltec_v2, lilygo_tbeam_SX1262 (ble only), lilygo_tbeam_SX1276 (ble only),
   lilygo_tlora_v2_1, meshadventurer (sx1262 + sx1268)
 -->
@@ -143,7 +133,6 @@ Every preview board uses the one-button interface: a **click** for the next page
 ## Known issues
 
 - Untested: screens, buttons, GPS and battery readings may be wrong on some boards.
-- Station G2 / G3: USB build only. Their Bluetooth build doesn't fit the app partition.
 - If a board won't boot, go back to stock MeshCore with the [official flasher](https://flasher.meshcore.co.uk) and report it.
 
 ## Reporting

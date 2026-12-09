@@ -4,7 +4,7 @@
 
 Cairn's own interface and MeshCore run as one Linux program on the K230 kit's 1232×568 AMOLED (rounded corners, touch), with LilyGO's keyboard base. The kit's radio is the LR2021: this build is not for other K230 boards. LilyGO's launcher stays installed, one key away.
 
-| Part | In Cairn 140 |
+| Part | In Cairn 141 (beta 4) |
 |---|---|
 | Screen and touch | landscape layouts made for the wide screen: an eight-tile Home with a clock, date and eight readings in its header, Battery, Nodes, Spectrum (with a Live view), Radios, the Player and Recorder |
 | Radio | LR2021 LoRa: send and receive, the Spectrum page, extra spreading factors (`set extra.sf`) |
@@ -21,14 +21,14 @@ Cairn's own interface and MeshCore run as one Linux program on the K230 kit's 12
 
 ## Which file
 
-Download from the [K230 beta 3 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-k230-140-3): it isn't in the main release and no online update offers it.
+Download from the [K230 beta 4 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-k230-141): it isn't in the main release and no online update offers it. Beta 4 (Cairn 141) has the plain sidebar glide, keeps a radio change made mid-frame, saves chats when Cairn is stopped and logs each start and stop; it has not yet been run on the kit (beta 3 has).
 
 | File | Use |
 |---|---|
-| `MeshCore-TDisplayK230-Cairn140-<date>-cairn-bin` | the program: `/root/cairn-bin` |
-| `MeshCore-TDisplayK230-Cairn140-<date>-cairn-switch` | brings Cairn back from LilyGO's launcher: `/root/cairn-switch` |
-| `MeshCore-TDisplayK230-Cairn140-<date>-S99zz_cairn` | the boot script: `/etc/init.d/S99zz_cairn` |
-| `MeshCore-TDisplayK230-Cairn140-<date>-nrf52840-bridge.uf2` / `.zip` | optional, untested: Cairn's Bluetooth bridge for the base's nRF52840 |
+| `MeshCore-TDisplayK230-Cairn141-<date>-cairn-bin` | the program: `/root/cairn-bin` |
+| `MeshCore-TDisplayK230-Cairn141-<date>-cairn-switch` | brings Cairn back from LilyGO's launcher: `/root/cairn-switch` |
+| `MeshCore-TDisplayK230-Cairn141-<date>-S99zz_cairn` | the boot script: `/etc/init.d/S99zz_cairn` |
+| `MeshCore-TDisplayK230-Cairn141-<date>-nrf52840-bridge.uf2` / `.zip` | optional, untested: Cairn's Bluetooth bridge for the base's nRF52840 |
 
 The release notes have the install steps (the kit's USB console, 115200 baud, user root).
 
