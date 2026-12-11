@@ -17,6 +17,25 @@ Download from the [latest release](https://github.com/cvhviz/CAIRN/releases/late
 
 Install, update and recovery all use the same file: double-tap **Reset** and copy the `.uf2` onto the drive that appears ([details](../install/nrf52-uf2.md)). Updating keeps your identity, contacts, channels and settings. Switching between the screen variants keeps them too.
 
+## L1 Pro 1W
+
+🧪 Experimental · [its pre-release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-wio-l1-1w-141) · not yet run on a board
+
+The 1 W version (Seeed's "Wio Tracker L1 Pro 1W", board v1.2) has the same screen, joystick and GPS with Seeed's Wio-SX1262-1W radio module (SX1262 and a SKY66122 front end, up to 30 dBm out, 902-928 MHz) and a 2300 mAh battery. It needs its own files: the L1 Pro's never switch its radio on.
+
+| Role | File |
+|---|---|
+| companion, the phone app over Bluetooth | `MeshCore-WioL1Pro1W-Cairn141-<date>-ble.uf2` |
+| companion, the app over USB | `MeshCore-WioL1Pro1W-Cairn141-<date>-usb.uf2` |
+| repeater | `MeshCore-WioL1Pro1W-Cairn141-<date>-repeater.uf2` |
+| room server | `MeshCore-WioL1Pro1W-Cairn141-<date>-room.uf2` |
+
+Install the same way: double-tap **Reset** and copy the `.uf2` onto the drive.
+
+- **Transmit power** is the radio chip's setting: 4 to start (about 23 dBm at the antenna), 12 at most (about 29 dBm). Seeed's datasheet recommends 12 at most and warns of damage above 15. The app shows the power at the antenna. Keep to your local limits, and never transmit without the antenna.
+- `get radio.vdet` (USB console or the app's command line) gives the radio's power detector at the peak of the last transmission, in mV: about 1500 at 16 dBm out, 3100 at 30.6 dBm (Seeed's datasheet).
+- The Grove port's 5 V supply is off.
+
 ## Buttons
 
 | Button | Does |
