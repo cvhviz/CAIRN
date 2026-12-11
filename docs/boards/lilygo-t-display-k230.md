@@ -4,7 +4,7 @@
 
 Cairn's own interface and MeshCore run as one Linux program on the K230 kit's 1232×568 AMOLED (rounded corners, touch), with LilyGO's keyboard base. The kit's radio is the LR2021: this build is not for other K230 boards. LilyGO's launcher stays installed, one key away.
 
-| Part | In Cairn 141 (beta 4) |
+| Part | In Cairn 142 (beta 5) |
 |---|---|
 | Screen and touch | landscape layouts made for the wide screen: an eight-tile Home with a clock, date and eight readings in its header, Battery, Nodes, Spectrum (with a Live view), Radios, the Player and Recorder |
 | Radio | LR2021 LoRa: send and receive, the Spectrum page, extra spreading factors (`set extra.sf`) |
@@ -21,16 +21,34 @@ Cairn's own interface and MeshCore run as one Linux program on the K230 kit's 12
 
 ## Which file
 
-Download from the [K230 beta 4 release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-tdisplay-k230-141): it isn't in the main release and no online update offers it. Beta 4 (Cairn 141) has the plain sidebar glide, keeps a radio change made mid-frame, saves chats when Cairn is stopped and logs each start and stop; it has not yet been run on the kit (beta 3 has).
+From Cairn 142 its files are in the **[latest release](https://github.com/cvhviz/CAIRN/releases/latest)** with every other board's; no online update offers them, so install each release by hand as below. Beta 5 (Cairn 142) is beta 4 (Cairn 141: the plain sidebar glide, a radio change made mid-frame kept, chats saved when Cairn is stopped, each start and stop logged) with Cairn 142's fixes. Neither has been run on the kit yet (beta 3 has). Betas 1 to 4 were [pre-releases](https://github.com/cvhviz/CAIRN/releases?q=experimental-tdisplay-k230&expanded=true) of their own.
 
 | File | Use |
 |---|---|
-| `MeshCore-TDisplayK230-Cairn141-<date>-cairn-bin` | the program: `/root/cairn-bin` |
-| `MeshCore-TDisplayK230-Cairn141-<date>-cairn-switch` | brings Cairn back from LilyGO's launcher: `/root/cairn-switch` |
-| `MeshCore-TDisplayK230-Cairn141-<date>-S99zz_cairn` | the boot script: `/etc/init.d/S99zz_cairn` |
-| `MeshCore-TDisplayK230-Cairn141-<date>-nrf52840-bridge.uf2` / `.zip` | optional, untested: Cairn's Bluetooth bridge for the base's nRF52840 |
+| `MeshCore-TDisplayK230-CairnN-<date>-cairn-bin` | the program: `/root/cairn-bin` |
+| `MeshCore-TDisplayK230-CairnN-<date>-cairn-switch` | brings Cairn back from LilyGO's launcher: `/root/cairn-switch` |
+| `MeshCore-TDisplayK230-CairnN-<date>-S99zz_cairn` | the boot script: `/etc/init.d/S99zz_cairn` |
+| `MeshCore-TDisplayK230-CairnN-<date>-nrf52840-bridge.uf2` / `.zip` | optional, untested: Cairn's Bluetooth bridge for the base's nRF52840 |
 
-The release notes have the install steps (the kit's USB console, 115200 baud, user root).
+## Install
+
+It needs a Linux shell on the board: the kit's USB console (the CH342 port, 115200 baud, user root). The kit's root filesystem is on its microSD card (ext4). Set the radio preset for your region on first start, before you send anything.
+
+1. Copy the files to the board (put the card in a Linux computer, or any way you like): `…-cairn-bin` to `/root/cairn-bin`, `…-cairn-switch` to `/root/cairn-switch`, `…-S99zz_cairn` to `/etc/init.d/S99zz_cairn`.
+2. On the board's console:
+   ```
+   chmod +x /root/cairn-bin /root/cairn-switch /etc/init.d/S99zz_cairn
+   /etc/init.d/S99zz_k230_phone_ui stop
+   mv /etc/init.d/S99zz_k230_phone_ui /root/S99zz_k230_phone_ui.off
+   /etc/init.d/S99zz_cairn start
+   ```
+   Cairn now starts at every boot. Its log is `/tmp/cairn.log`.
+3. **Updating** from an earlier beta: stop Cairn (`/etc/init.d/S99zz_cairn stop`), replace `/root/cairn-bin`, `chmod +x` it, and start it again. Replace the other two files too if the release notes say they changed.
+4. **To undo:** `/etc/init.d/S99zz_cairn stop; rm /etc/init.d/S99zz_cairn; mv /root/S99zz_k230_phone_ui.off /etc/init.d/S99zz_k230_phone_ui`
+
+**Bluetooth (optional, untested):** the phone link needs Cairn's bridge on the base's nRF52840. LilyGO's firmware on our base does not accept AT+DFU, so connect the nRF52840's own USB-C port to a computer, double-tap its reset button, and copy the `.uf2` onto the drive that appears. LilyGO's original firmware goes back on the same way (their repository's `firmware/*.uf2`). With LilyGO's firmware on the chip, the scanner still works; the phone link stays off.
+
+When sending a log, don't use `grep` or `cat` on all of `/tmp`: `/tmp/cairn.in` is a pipe and the shell will wait on it.
 
 ## Switching between Cairn and LilyGO's launcher
 

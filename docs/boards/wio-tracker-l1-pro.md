@@ -19,16 +19,16 @@ Install, update and recovery all use the same file: double-tap **Reset** and cop
 
 ## L1 Pro 1W
 
-🧪 Experimental · [its pre-release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-wio-l1-1w-141) · not yet run on a board
+Experimental · in the [latest release](https://github.com/cvhviz/CAIRN/releases/latest) from Cairn 142 (Cairn 141: [a pre-release](https://github.com/cvhviz/CAIRN/releases/tag/experimental-wio-l1-1w-141)) · not yet run on a board
 
 The 1 W version (Seeed's "Wio Tracker L1 Pro 1W", board v1.2) has the same screen, joystick and GPS with Seeed's Wio-SX1262-1W radio module (SX1262 and a SKY66122 front end, up to 30 dBm out, 902-928 MHz) and a 2300 mAh battery. It needs its own files: the L1 Pro's never switch its radio on.
 
 | Role | File |
 |---|---|
-| companion, the phone app over Bluetooth | `MeshCore-WioL1Pro1W-Cairn141-<date>-ble.uf2` |
-| companion, the app over USB | `MeshCore-WioL1Pro1W-Cairn141-<date>-usb.uf2` |
-| repeater | `MeshCore-WioL1Pro1W-Cairn141-<date>-repeater.uf2` |
-| room server | `MeshCore-WioL1Pro1W-Cairn141-<date>-room.uf2` |
+| companion, the phone app over Bluetooth | `MeshCore-WioL1Pro1W-CairnN-<date>-ble.uf2` |
+| companion, the app over USB | `MeshCore-WioL1Pro1W-CairnN-<date>-usb.uf2` |
+| repeater | `MeshCore-WioL1Pro1W-CairnN-<date>-repeater.uf2` |
+| room server | `MeshCore-WioL1Pro1W-CairnN-<date>-room.uf2` |
 
 Install the same way: double-tap **Reset** and copy the `.uf2` onto the drive.
 
